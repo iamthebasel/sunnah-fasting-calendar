@@ -1,0 +1,253 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//iamthebasel//sunnah-fasting-calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:أيام يحرم صيامها
+X-WR-CALDESC:عيد الفطر، عيد الأضحى، وأيام التش
+ ريق — بتوقيت مصر.
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-APPLE-CALENDAR-COLOR:#C62828
+BEGIN:VEVENT
+UID:eid-fitr-1448-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:عيد الفطر: يحرم صيامه (تقريبي)
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\n⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حد
+ ّية فلكيًا، وقد يتأخر يومًا بحسب إعلان د
+ ار الإفتاء المصرية. سيُحدَّث التقويم تلق
+ ائيًا بعد الإعلان.\n\nتقويم صيام التطوع — 
+ مصر · المصدر والتفاصيل: https://iamthebasel.github.io/s
+ unnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-adha-1448-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:عيد الأضحى: يحرم صيامه (تقريبي)
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\n⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حد
+ ّية فلكيًا، وقد يتأخر يومًا بحسب إعلان د
+ ار الإفتاء المصرية. سيُحدَّث التقويم تلق
+ ائيًا بعد الإعلان.\n\nتقويم صيام التطوع — 
+ مصر · المصدر والتفاصيل: https://iamthebasel.github.io/s
+ unnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tashreeq-1448-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270520
+SUMMARY:أيام التشريق (11–13 ذو الحجة): لا تُصام 
+ (تقريبي)
+DESCRIPTION:عن نبيشة الهذلي رضي الله عنه قال: ق
+ ال رسول الله ﷺ: «أيام التشريق أيام أكل وش
+ رب». [رواه مسلم 1141]\n\nويُستثنى الحاج الذي 
+ لم يجد الهدي.\n\n⚠ تاريخ تقريبي: رؤية هلال 
+ هذا الشهر حدّية فلكيًا، وقد يتأخر يومًا 
+ بحسب إعلان دار الإفتاء المصرية. سيُحدَّث
+  التقويم تلقائيًا بعد الإعلان.\n\nتقويم صي
+ ام التطوع — مصر · المصدر والتفاصيل: https://i
+ amthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-fitr-1449-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:عيد الفطر: يحرم صيامه (تقريبي)
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\n⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حد
+ ّية فلكيًا، وقد يتأخر يومًا بحسب إعلان د
+ ار الإفتاء المصرية. سيُحدَّث التقويم تلق
+ ائيًا بعد الإعلان.\n\nتقويم صيام التطوع — 
+ مصر · المصدر والتفاصيل: https://iamthebasel.github.io/s
+ unnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-adha-1449-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:عيد الأضحى: يحرم صيامه
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\nالتاريخ محسوب فلكيًا لمصر، والشهر واض
+ ح الرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتق
+ ويم صيام التطوع — مصر · المصدر والتفاصيل
+ : https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tashreeq-1449-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280506
+DTEND;VALUE=DATE:20280509
+SUMMARY:أيام التشريق (11–13 ذو الحجة): لا تُصام
+DESCRIPTION:عن نبيشة الهذلي رضي الله عنه قال: ق
+ ال رسول الله ﷺ: «أيام التشريق أيام أكل وش
+ رب». [رواه مسلم 1141]\n\nويُستثنى الحاج الذي 
+ لم يجد الهدي.\n\nالتاريخ محسوب فلكيًا لمصر
+ ، والشهر واضح الرؤية؛ يُراجَع مع الإعلان
+  الرسمي.\n\nتقويم صيام التطوع — مصر · المص
+ در والتفاصيل: https://iamthebasel.github.io/sunnah-fasting-cale
+ ndar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-fitr-1450-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290215
+DTEND;VALUE=DATE:20290216
+SUMMARY:عيد الفطر: يحرم صيامه (تقريبي)
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\n⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حد
+ ّية فلكيًا، وقد يتأخر يومًا بحسب إعلان د
+ ار الإفتاء المصرية. سيُحدَّث التقويم تلق
+ ائيًا بعد الإعلان.\n\nتقويم صيام التطوع — 
+ مصر · المصدر والتفاصيل: https://iamthebasel.github.io/s
+ unnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-adha-1450-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290424
+DTEND;VALUE=DATE:20290425
+SUMMARY:عيد الأضحى: يحرم صيامه
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\nالتاريخ محسوب فلكيًا لمصر، والشهر واض
+ ح الرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتق
+ ويم صيام التطوع — مصر · المصدر والتفاصيل
+ : https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tashreeq-1450-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290425
+DTEND;VALUE=DATE:20290428
+SUMMARY:أيام التشريق (11–13 ذو الحجة): لا تُصام
+DESCRIPTION:عن نبيشة الهذلي رضي الله عنه قال: ق
+ ال رسول الله ﷺ: «أيام التشريق أيام أكل وش
+ رب». [رواه مسلم 1141]\n\nويُستثنى الحاج الذي 
+ لم يجد الهدي.\n\nالتاريخ محسوب فلكيًا لمصر
+ ، والشهر واضح الرؤية؛ يُراجَع مع الإعلان
+  الرسمي.\n\nتقويم صيام التطوع — مصر · المص
+ در والتفاصيل: https://iamthebasel.github.io/sunnah-fasting-cale
+ ndar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-fitr-1451-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300204
+DTEND;VALUE=DATE:20300205
+SUMMARY:عيد الفطر: يحرم صيامه
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\nالتاريخ محسوب فلكيًا لمصر، والشهر واض
+ ح الرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتق
+ ويم صيام التطوع — مصر · المصدر والتفاصيل
+ : https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-adha-1451-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300413
+DTEND;VALUE=DATE:20300414
+SUMMARY:عيد الأضحى: يحرم صيامه
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\nالتاريخ محسوب فلكيًا لمصر، والشهر واض
+ ح الرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتق
+ ويم صيام التطوع — مصر · المصدر والتفاصيل
+ : https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tashreeq-1451-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300414
+DTEND;VALUE=DATE:20300417
+SUMMARY:أيام التشريق (11–13 ذو الحجة): لا تُصام
+DESCRIPTION:عن نبيشة الهذلي رضي الله عنه قال: ق
+ ال رسول الله ﷺ: «أيام التشريق أيام أكل وش
+ رب». [رواه مسلم 1141]\n\nويُستثنى الحاج الذي 
+ لم يجد الهدي.\n\nالتاريخ محسوب فلكيًا لمصر
+ ، والشهر واضح الرؤية؛ يُراجَع مع الإعلان
+  الرسمي.\n\nتقويم صيام التطوع — مصر · المص
+ در والتفاصيل: https://iamthebasel.github.io/sunnah-fasting-cale
+ ndar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-fitr-1452-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20310124
+DTEND;VALUE=DATE:20310125
+SUMMARY:عيد الفطر: يحرم صيامه
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\nالتاريخ محسوب فلكيًا لمصر، والشهر واض
+ ح الرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتق
+ ويم صيام التطوع — مصر · المصدر والتفاصيل
+ : https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-adha-1452-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20310402
+DTEND;VALUE=DATE:20310403
+SUMMARY:عيد الأضحى: يحرم صيامه
+DESCRIPTION:عن أبي سعيد الخدري رضي الله عنه «أن
+  رسول الله ﷺ نهى عن صيام يومين: يوم الفطر
+ ، ويوم النحر». [رواه البخاري 1991، ومسلم 1138]
+ \n\nالتاريخ محسوب فلكيًا لمصر، والشهر واض
+ ح الرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتق
+ ويم صيام التطوع — مصر · المصدر والتفاصيل
+ : https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tashreeq-1452-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20310403
+DTEND;VALUE=DATE:20310406
+SUMMARY:أيام التشريق (11–13 ذو الحجة): لا تُصام
+DESCRIPTION:عن نبيشة الهذلي رضي الله عنه قال: ق
+ ال رسول الله ﷺ: «أيام التشريق أيام أكل وش
+ رب». [رواه مسلم 1141]\n\nويُستثنى الحاج الذي 
+ لم يجد الهدي.\n\nالتاريخ محسوب فلكيًا لمصر
+ ، والشهر واضح الرؤية؛ يُراجَع مع الإعلان
+  الرسمي.\n\nتقويم صيام التطوع — مصر · المص
+ در والتفاصيل: https://iamthebasel.github.io/sunnah-fasting-cale
+ ndar/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

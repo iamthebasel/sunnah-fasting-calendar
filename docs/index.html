@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقويم صيام التطوع — مصر</title>
+<meta name="description" content="تقويم قابل للاشتراك في Google Calendar وApple وOutlook لأيام صيام التطوع، محسوب لمصر ومُصحَّح بإعلانات دار الإفتاء.">
+<style>
+  :root{--ink:#1d2a22;--muted:#5d6b62;--line:#e3e8e4;--bg:#fbfcfa;--card:#fff;--accent:#2e7d32}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+  main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+  h1{font-size:2rem;margin:0 0 4px}
+  .lead{color:var(--muted);margin:0 0 32px}
+  h2{font-size:1.2rem;margin:40px 0 12px}
+  .cal{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:12px 0;border-inline-start:6px solid var(--c)}
+  .cal h3{margin:0;font-size:1.1rem}
+  .cal p{margin:4px 0 12px;color:var(--muted);font-size:.95rem}
+  .btns{display:flex;flex-wrap:wrap;gap:8px}
+  .btns a,.btns button{font:inherit;font-size:.9rem;padding:6px 14px;border-radius:8px;border:1px solid var(--line);background:#f4f7f4;color:var(--ink);text-decoration:none;cursor:pointer}
+  .btns a.g{background:var(--accent);color:#fff;border-color:var(--accent)}
+  ul.next{list-style:none;padding:0;margin:0}
+  ul.next li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .when{color:var(--muted);white-space:nowrap}
+  .approx{font-size:.8rem;background:#fff4d6;border-radius:6px;padding:0 6px;margin-inline-start:6px}
+  .note{font-size:.92rem;color:var(--muted)}
+  code{background:#eef2ee;padding:1px 6px;border-radius:4px;direction:ltr;display:inline-block}
+</style>
+</head>
+<body>
+<main>
+  <h1>تقويم صيام التطوع</h1>
+  <p class="lead">أيام صيام التطوع في تقويمك، بتاريخها في مصر. التواريخ محسوبة فلكيًا لمصر، وتُصحَّح بعد إعلان دار الإفتاء المصرية لرؤية الهلال، ويتحدث تقويمك تلقائيًا.</p>
+
+  <h2>اشترك</h2>
+  <div id="cals"></div>
+  <p class="note">في Google Calendar: زر «أضف إلى Google» يعمل من الكمبيوتر. أو من الإعدادات اختر «إضافة تقويم ← من عنوان URL» والصق الرابط. بعد الإضافة يظهر على هاتفك تلقائيًا.</p>
+
+  <h2>الأيام القادمة</h2>
+  <ul class="next" id="next"><li>…</li></ul>
+
+  <h2>كيف تُحسب التواريخ؟</h2>
+  <p>يُحسب لكل شهر مكث الهلال بعد غروب الشمس في القاهرة وأسوان ومرسى مطروح. الشهور التي تكون رؤيتها واضحة فلكيًا تُحسب تلقائيًا، أما الشهور الحدّية فتُعلَّم <span class="approx">تقريبي</span> حتى يصدر إعلان دار الإفتاء ثم تُصحَّح. اختُبرت الطريقة على 22 إعلانًا رسميًا بين 2019 و2026.</p>
+  <p class="note">المصدر مفتوح على <a href="https://github.com/iamthebasel/sunnah-fasting-calendar">GitHub</a> — <a href="months.json">جدول بدايات الشهور</a>.</p>
+</main>
+<script>
+const BASE = location.origin + location.pathname.replace(/[^/]*$/, "");
+const CALS = [
+  ["occasions", "المناسبات", "عرفة، تاسوعاء وعاشوراء، الست من شوال، المحرم، شعبان، عشر ذي الحجة", "#2e7d32"],
+  ["white-days", "الأيام البيض", "13 و14 و15 من كل شهر هجري", "#f9a825"],
+  ["monday-thursday", "الاثنين والخميس", "كل اثنين وخميس، مع استبعاد رمضان والعيدين وأيام التشريق", "#1565c0"],
+  ["forbidden", "أيام يحرم صيامها", "العيدان وأيام التشريق", "#c62828"],
+  ["all", "الكل في تقويم واحد", "كل ما سبق مجمّعًا", "#455a64"],
+];
+const box = document.getElementById("cals");
+for (const [key, name, desc, color] of CALS) {
+  const https = BASE + key + ".ics", webcal = https.replace(/^https?:/, "webcal:");
+  const g = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal);
+  const d = document.createElement("div");
+  d.className = "cal"; d.style.setProperty("--c", color);
+  d.innerHTML = `<h3>${name}</h3><p>${desc}</p><div class="btns">
+    <a class="g" href="${g}" target="_blank" rel="noopener">أضف إلى Google</a>
+    <a href="${webcal}">Apple / Outlook</a>
+    <button type="button">انسخ الرابط</button></div>`;
+  d.querySelector("button").onclick = (e) => {
+    navigator.clipboard.writeText(https).then(() => { e.target.textContent = "تم النسخ ✓"; });
+  };
+  box.appendChild(d);
+}
+const fmt = new Intl.DateTimeFormat("ar-EG", {weekday: "long", day: "numeric", month: "long", year: "numeric"});
+const today = new Date().toISOString().slice(0, 10);
+fetch("events.json").then(r => r.json()).then(evs => {
+  const up = evs.filter(e => e.calendar !== "monday-thursday" && e.calendar !== "forbidden" && e.end >= today).slice(0, 8);
+  document.getElementById("next").innerHTML = up.map(e => {
+    const t = e.title.replace(" (تقريبي)", "");
+    const approx = e.status === "critical" ? '<span class="approx">تقريبي</span>' : "";
+    return `<li><span>${t}${approx}</span><span class="when">${fmt.format(new Date(e.start + "T12:00"))}</span></li>`;
+  }).join("");
+});
+</script>
+</body>
+</html>

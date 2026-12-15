@@ -1,0 +1,23 @@
+name: Crescent alerts
+
+on:
+  schedule:
+    - cron: "17 6 * * *"     # daily, 08:17/09:17 Cairo — the morning of each observation day
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Open, remind or close crescent issues
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/alerts.py

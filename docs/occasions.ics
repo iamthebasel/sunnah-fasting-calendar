@@ -1,0 +1,567 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//iamthebasel//sunnah-fasting-calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:صيام التطوع: المناسبات
+X-WR-CALDESC:عرفة، تاسوعاء وعاشوراء، الست من ش
+ وال، المحرم، شعبان، عشر ذي الحجة — بتوقي
+ ت مصر.
+X-WR-TIMEZONE:Africa/Cairo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-APPLE-CALENDAR-COLOR:#2E7D32
+BEGIN:VEVENT
+UID:shaban-1448-08@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270208
+SUMMARY:شهر شعبان: كان ﷺ يكثر الصيام فيه
+DESCRIPTION:عن عائشة رضي الله عنها قالت: «… وما
+  رأيته أكثر صيامًا منه في شعبان». [رواه ال
+ بخاري 1969، ومسلم 1156]\n\nتنبيه: قال ﷺ: «لا يت
+ قدمن أحدكم رمضان بصوم يوم أو يومين، إلا أ
+ ن يكون رجل كان يصوم صومه فليصم ذلك اليوم»
+ . [رواه البخاري 1914، ومسلم 1082]\n\nالتاريخ مح
+ سوب فلكيًا لمصر، والشهر واضح الرؤية؛ يُر
+ اجَع مع الإعلان الرسمي.\n\nتقويم صيام التط
+ وع — مصر · المصدر والتفاصيل: https://iamthebasel.gi
+ thub.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shawwal6-1448-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270408
+SUMMARY:موسم صيام الست من شوال (تقريبي)
+DESCRIPTION:عن أبي أيوب الأنصاري رضي الله عنه أ
+ ن رسول الله ﷺ قال: «من صام رمضان ثم أتبعه 
+ ستًا من شوال كان كصيام الدهر». [رواه مسلم 
+ 1164]\n\nتبدأ من 2 شوال؛ يوم العيد لا يُصام.\n\n
+ ⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حدّي
+ ة فلكيًا، وقد يتأخر يومًا بحسب إعلان دار 
+ الإفتاء المصرية. سيُحدَّث التقويم تلقائ
+ يًا بعد الإعلان.\n\nتقويم صيام التطوع — مص
+ ر · المصدر والتفاصيل: https://iamthebasel.github.io/sunna
+ h-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dhulhijja10-1448-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270516
+SUMMARY:العشر الأوائل من ذي الحجة: فضل العمل 
+ الصالح (تقريبي)
+DESCRIPTION:عن ابن عباس رضي الله عنهما أن النبي
+  ﷺ قال: «ما العمل في أيام أفضل منها في هذه
+ »، قالوا: ولا الجهاد؟ قال: «ولا الجهاد، إ
+ لا رجل خرج يخاطر بنفسه وماله فلم يرجع بشي
+ ء». [رواه البخاري 969]\n\nالصيام من العمل الص
+ الح الداخل في عموم هذا الفضل. أما حديث صي
+ امه ﷺ تسع ذي الحجة فمختلَف في صحته.\n\n⚠ ت
+ اريخ تقريبي: رؤية هلال هذا الشهر حدّية فل
+ كيًا، وقد يتأخر يومًا بحسب إعلان دار الإ
+ فتاء المصرية. سيُحدَّث التقويم تلقائيًا 
+ بعد الإعلان.\n\nتقويم صيام التطوع — مصر · 
+ المصدر والتفاصيل: https://iamthebasel.github.io/sunnah-fast
+ ing-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arafah-1448-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:صيام يوم عرفة (تقريبي)
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «صيام يوم عرفة أحتسب على الله أن ي
+ كفّر السنة التي قبله والسنة التي بعده». [
+ رواه مسلم 1162]\n\nلغير الحاج.\n\n⚠ تاريخ تقري
+ بي: رؤية هلال هذا الشهر حدّية فلكيًا، وقد
+  يتأخر يومًا بحسب إعلان دار الإفتاء المص
+ رية. سيُحدَّث التقويم تلقائيًا بعد الإعل
+ ان.\n\nتقويم صيام التطوع — مصر · المصدر وا
+ لتفاصيل: https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muharram-1449-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270705
+SUMMARY:شهر الله المحرم: أفضل الصيام بعد رمضا
+ ن
+DESCRIPTION:عن أبي هريرة رضي الله عنه قال: قال ر
+ سول الله ﷺ: «أفضل الصيام بعد رمضان شهر ال
+ له المحرم». [رواه مسلم 1163]\n\nالتاريخ محسوب
+  فلكيًا لمصر، والشهر واضح الرؤية؛ يُراجَ
+ ع مع الإعلان الرسمي.\n\nتقويم صيام التطوع 
+ — مصر · المصدر والتفاصيل: https://iamthebasel.github.
+ io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tasua-1449-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:صيام تاسوعاء (9 المحرم)
+DESCRIPTION:عن ابن عباس رضي الله عنهما قال: قال 
+ رسول الله ﷺ: «لئن بقيت إلى قابل لأصومن ال
+ تاسع». [رواه مسلم 1134]\n\nالتاريخ محسوب فلكي
+ ًا لمصر، والشهر واضح الرؤية؛ يُراجَع مع 
+ الإعلان الرسمي.\n\nتقويم صيام التطوع — مص
+ ر · المصدر والتفاصيل: https://iamthebasel.github.io/sunna
+ h-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ashura-1449-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:صيام يوم عاشوراء (10 المحرم)
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «وصيام يوم عاشوراء أحتسب على الله 
+ أن يكفّر السنة التي قبله». [رواه مسلم 1162]\n
+ \nالتاريخ محسوب فلكيًا لمصر، والشهر واضح 
+ الرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتقو
+ يم صيام التطوع — مصر · المصدر والتفاصيل: 
+ https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shaban-1449-08@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20280128
+SUMMARY:شهر شعبان: كان ﷺ يكثر الصيام فيه
+DESCRIPTION:عن عائشة رضي الله عنها قالت: «… وما
+  رأيته أكثر صيامًا منه في شعبان». [رواه ال
+ بخاري 1969، ومسلم 1156]\n\nتنبيه: قال ﷺ: «لا يت
+ قدمن أحدكم رمضان بصوم يوم أو يومين، إلا أ
+ ن يكون رجل كان يصوم صومه فليصم ذلك اليوم»
+ . [رواه البخاري 1914، ومسلم 1082]\n\nالتاريخ مح
+ سوب فلكيًا لمصر، والشهر واضح الرؤية؛ يُر
+ اجَع مع الإعلان الرسمي.\n\nتقويم صيام التط
+ وع — مصر · المصدر والتفاصيل: https://iamthebasel.gi
+ thub.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shawwal6-1449-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280228
+DTEND;VALUE=DATE:20280327
+SUMMARY:موسم صيام الست من شوال (تقريبي)
+DESCRIPTION:عن أبي أيوب الأنصاري رضي الله عنه أ
+ ن رسول الله ﷺ قال: «من صام رمضان ثم أتبعه 
+ ستًا من شوال كان كصيام الدهر». [رواه مسلم 
+ 1164]\n\nتبدأ من 2 شوال؛ يوم العيد لا يُصام.\n\n
+ ⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حدّي
+ ة فلكيًا، وقد يتأخر يومًا بحسب إعلان دار 
+ الإفتاء المصرية. سيُحدَّث التقويم تلقائ
+ يًا بعد الإعلان.\n\nتقويم صيام التطوع — مص
+ ر · المصدر والتفاصيل: https://iamthebasel.github.io/sunna
+ h-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dhulhijja10-1449-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280426
+DTEND;VALUE=DATE:20280505
+SUMMARY:العشر الأوائل من ذي الحجة: فضل العمل 
+ الصالح
+DESCRIPTION:عن ابن عباس رضي الله عنهما أن النبي
+  ﷺ قال: «ما العمل في أيام أفضل منها في هذه
+ »، قالوا: ولا الجهاد؟ قال: «ولا الجهاد، إ
+ لا رجل خرج يخاطر بنفسه وماله فلم يرجع بشي
+ ء». [رواه البخاري 969]\n\nالصيام من العمل الص
+ الح الداخل في عموم هذا الفضل. أما حديث صي
+ امه ﷺ تسع ذي الحجة فمختلَف في صحته.\n\nالت
+ اريخ محسوب فلكيًا لمصر، والشهر واضح الرؤ
+ ية؛ يُراجَع مع الإعلان الرسمي.\n\nتقويم صي
+ ام التطوع — مصر · المصدر والتفاصيل: https://i
+ amthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arafah-1449-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280504
+DTEND;VALUE=DATE:20280505
+SUMMARY:صيام يوم عرفة
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «صيام يوم عرفة أحتسب على الله أن ي
+ كفّر السنة التي قبله والسنة التي بعده». [
+ رواه مسلم 1162]\n\nلغير الحاج.\n\nالتاريخ محسو
+ ب فلكيًا لمصر، والشهر واضح الرؤية؛ يُراج
+ َع مع الإعلان الرسمي.\n\nتقويم صيام التطوع
+  — مصر · المصدر والتفاصيل: https://iamthebasel.github
+ .io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muharram-1450-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280624
+SUMMARY:شهر الله المحرم: أفضل الصيام بعد رمضا
+ ن
+DESCRIPTION:عن أبي هريرة رضي الله عنه قال: قال ر
+ سول الله ﷺ: «أفضل الصيام بعد رمضان شهر ال
+ له المحرم». [رواه مسلم 1163]\n\nالتاريخ محسوب
+  فلكيًا لمصر، والشهر واضح الرؤية؛ يُراجَ
+ ع مع الإعلان الرسمي.\n\nتقويم صيام التطوع 
+ — مصر · المصدر والتفاصيل: https://iamthebasel.github.
+ io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tasua-1450-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280602
+DTEND;VALUE=DATE:20280603
+SUMMARY:صيام تاسوعاء (9 المحرم)
+DESCRIPTION:عن ابن عباس رضي الله عنهما قال: قال 
+ رسول الله ﷺ: «لئن بقيت إلى قابل لأصومن ال
+ تاسع». [رواه مسلم 1134]\n\nالتاريخ محسوب فلكي
+ ًا لمصر، والشهر واضح الرؤية؛ يُراجَع مع 
+ الإعلان الرسمي.\n\nتقويم صيام التطوع — مص
+ ر · المصدر والتفاصيل: https://iamthebasel.github.io/sunna
+ h-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ashura-1450-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:صيام يوم عاشوراء (10 المحرم)
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «وصيام يوم عاشوراء أحتسب على الله 
+ أن يكفّر السنة التي قبله». [رواه مسلم 1162]\n
+ \nالتاريخ محسوب فلكيًا لمصر، والشهر واضح 
+ الرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتقو
+ يم صيام التطوع — مصر · المصدر والتفاصيل: 
+ https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shaban-1450-08@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20281217
+DTEND;VALUE=DATE:20290116
+SUMMARY:شهر شعبان: كان ﷺ يكثر الصيام فيه
+DESCRIPTION:عن عائشة رضي الله عنها قالت: «… وما
+  رأيته أكثر صيامًا منه في شعبان». [رواه ال
+ بخاري 1969، ومسلم 1156]\n\nتنبيه: قال ﷺ: «لا يت
+ قدمن أحدكم رمضان بصوم يوم أو يومين، إلا أ
+ ن يكون رجل كان يصوم صومه فليصم ذلك اليوم»
+ . [رواه البخاري 1914، ومسلم 1082]\n\nالتاريخ مح
+ سوب فلكيًا لمصر، والشهر واضح الرؤية؛ يُر
+ اجَع مع الإعلان الرسمي.\n\nتقويم صيام التط
+ وع — مصر · المصدر والتفاصيل: https://iamthebasel.gi
+ thub.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shawwal6-1450-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290216
+DTEND;VALUE=DATE:20290316
+SUMMARY:موسم صيام الست من شوال (تقريبي)
+DESCRIPTION:عن أبي أيوب الأنصاري رضي الله عنه أ
+ ن رسول الله ﷺ قال: «من صام رمضان ثم أتبعه 
+ ستًا من شوال كان كصيام الدهر». [رواه مسلم 
+ 1164]\n\nتبدأ من 2 شوال؛ يوم العيد لا يُصام.\n\n
+ ⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حدّي
+ ة فلكيًا، وقد يتأخر يومًا بحسب إعلان دار 
+ الإفتاء المصرية. سيُحدَّث التقويم تلقائ
+ يًا بعد الإعلان.\n\nتقويم صيام التطوع — مص
+ ر · المصدر والتفاصيل: https://iamthebasel.github.io/sunna
+ h-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dhulhijja10-1450-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290415
+DTEND;VALUE=DATE:20290424
+SUMMARY:العشر الأوائل من ذي الحجة: فضل العمل 
+ الصالح
+DESCRIPTION:عن ابن عباس رضي الله عنهما أن النبي
+  ﷺ قال: «ما العمل في أيام أفضل منها في هذه
+ »، قالوا: ولا الجهاد؟ قال: «ولا الجهاد، إ
+ لا رجل خرج يخاطر بنفسه وماله فلم يرجع بشي
+ ء». [رواه البخاري 969]\n\nالصيام من العمل الص
+ الح الداخل في عموم هذا الفضل. أما حديث صي
+ امه ﷺ تسع ذي الحجة فمختلَف في صحته.\n\nالت
+ اريخ محسوب فلكيًا لمصر، والشهر واضح الرؤ
+ ية؛ يُراجَع مع الإعلان الرسمي.\n\nتقويم صي
+ ام التطوع — مصر · المصدر والتفاصيل: https://i
+ amthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arafah-1450-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290423
+DTEND;VALUE=DATE:20290424
+SUMMARY:صيام يوم عرفة
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «صيام يوم عرفة أحتسب على الله أن ي
+ كفّر السنة التي قبله والسنة التي بعده». [
+ رواه مسلم 1162]\n\nلغير الحاج.\n\nالتاريخ محسو
+ ب فلكيًا لمصر، والشهر واضح الرؤية؛ يُراج
+ َع مع الإعلان الرسمي.\n\nتقويم صيام التطوع
+  — مصر · المصدر والتفاصيل: https://iamthebasel.github
+ .io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muharram-1451-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290515
+DTEND;VALUE=DATE:20290613
+SUMMARY:شهر الله المحرم: أفضل الصيام بعد رمضا
+ ن (تقريبي)
+DESCRIPTION:عن أبي هريرة رضي الله عنه قال: قال ر
+ سول الله ﷺ: «أفضل الصيام بعد رمضان شهر ال
+ له المحرم». [رواه مسلم 1163]\n\n⚠ تاريخ تقريب
+ ي: رؤية هلال هذا الشهر حدّية فلكيًا، وقد 
+ يتأخر يومًا بحسب إعلان دار الإفتاء المصر
+ ية. سيُحدَّث التقويم تلقائيًا بعد الإعلا
+ ن.\n\nتقويم صيام التطوع — مصر · المصدر وال
+ تفاصيل: https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tasua-1451-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290523
+DTEND;VALUE=DATE:20290524
+SUMMARY:صيام تاسوعاء (9 المحرم) (تقريبي)
+DESCRIPTION:عن ابن عباس رضي الله عنهما قال: قال 
+ رسول الله ﷺ: «لئن بقيت إلى قابل لأصومن ال
+ تاسع». [رواه مسلم 1134]\n\n⚠ تاريخ تقريبي: رؤ
+ ية هلال هذا الشهر حدّية فلكيًا، وقد يتأخ
+ ر يومًا بحسب إعلان دار الإفتاء المصرية. س
+ يُحدَّث التقويم تلقائيًا بعد الإعلان.\n\n
+ تقويم صيام التطوع — مصر · المصدر والتفاص
+ يل: https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ashura-1451-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20290524
+DTEND;VALUE=DATE:20290525
+SUMMARY:صيام يوم عاشوراء (10 المحرم) (تقريبي)
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «وصيام يوم عاشوراء أحتسب على الله 
+ أن يكفّر السنة التي قبله». [رواه مسلم 1162]\n
+ \n⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حدّ
+ ية فلكيًا، وقد يتأخر يومًا بحسب إعلان دا
+ ر الإفتاء المصرية. سيُحدَّث التقويم تلقا
+ ئيًا بعد الإعلان.\n\nتقويم صيام التطوع — م
+ صر · المصدر والتفاصيل: https://iamthebasel.github.io/sun
+ nah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shaban-1451-08@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20291207
+DTEND;VALUE=DATE:20300105
+SUMMARY:شهر شعبان: كان ﷺ يكثر الصيام فيه
+DESCRIPTION:عن عائشة رضي الله عنها قالت: «… وما
+  رأيته أكثر صيامًا منه في شعبان». [رواه ال
+ بخاري 1969، ومسلم 1156]\n\nتنبيه: قال ﷺ: «لا يت
+ قدمن أحدكم رمضان بصوم يوم أو يومين، إلا أ
+ ن يكون رجل كان يصوم صومه فليصم ذلك اليوم»
+ . [رواه البخاري 1914، ومسلم 1082]\n\nالتاريخ مح
+ سوب فلكيًا لمصر، والشهر واضح الرؤية؛ يُر
+ اجَع مع الإعلان الرسمي.\n\nتقويم صيام التط
+ وع — مصر · المصدر والتفاصيل: https://iamthebasel.gi
+ thub.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shawwal6-1451-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300205
+DTEND;VALUE=DATE:20300305
+SUMMARY:موسم صيام الست من شوال
+DESCRIPTION:عن أبي أيوب الأنصاري رضي الله عنه أ
+ ن رسول الله ﷺ قال: «من صام رمضان ثم أتبعه 
+ ستًا من شوال كان كصيام الدهر». [رواه مسلم 
+ 1164]\n\nتبدأ من 2 شوال؛ يوم العيد لا يُصام.\n\n
+ التاريخ محسوب فلكيًا لمصر، والشهر واضح ا
+ لرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتقوي
+ م صيام التطوع — مصر · المصدر والتفاصيل: ht
+ tps://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dhulhijja10-1451-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300404
+DTEND;VALUE=DATE:20300413
+SUMMARY:العشر الأوائل من ذي الحجة: فضل العمل 
+ الصالح
+DESCRIPTION:عن ابن عباس رضي الله عنهما أن النبي
+  ﷺ قال: «ما العمل في أيام أفضل منها في هذه
+ »، قالوا: ولا الجهاد؟ قال: «ولا الجهاد، إ
+ لا رجل خرج يخاطر بنفسه وماله فلم يرجع بشي
+ ء». [رواه البخاري 969]\n\nالصيام من العمل الص
+ الح الداخل في عموم هذا الفضل. أما حديث صي
+ امه ﷺ تسع ذي الحجة فمختلَف في صحته.\n\nالت
+ اريخ محسوب فلكيًا لمصر، والشهر واضح الرؤ
+ ية؛ يُراجَع مع الإعلان الرسمي.\n\nتقويم صي
+ ام التطوع — مصر · المصدر والتفاصيل: https://i
+ amthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arafah-1451-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300412
+DTEND;VALUE=DATE:20300413
+SUMMARY:صيام يوم عرفة
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «صيام يوم عرفة أحتسب على الله أن ي
+ كفّر السنة التي قبله والسنة التي بعده». [
+ رواه مسلم 1162]\n\nلغير الحاج.\n\nالتاريخ محسو
+ ب فلكيًا لمصر، والشهر واضح الرؤية؛ يُراج
+ َع مع الإعلان الرسمي.\n\nتقويم صيام التطوع
+  — مصر · المصدر والتفاصيل: https://iamthebasel.github
+ .io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muharram-1452-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300504
+DTEND;VALUE=DATE:20300602
+SUMMARY:شهر الله المحرم: أفضل الصيام بعد رمضا
+ ن (تقريبي)
+DESCRIPTION:عن أبي هريرة رضي الله عنه قال: قال ر
+ سول الله ﷺ: «أفضل الصيام بعد رمضان شهر ال
+ له المحرم». [رواه مسلم 1163]\n\n⚠ تاريخ تقريب
+ ي: رؤية هلال هذا الشهر حدّية فلكيًا، وقد 
+ يتأخر يومًا بحسب إعلان دار الإفتاء المصر
+ ية. سيُحدَّث التقويم تلقائيًا بعد الإعلا
+ ن.\n\nتقويم صيام التطوع — مصر · المصدر وال
+ تفاصيل: https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tasua-1452-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300512
+DTEND;VALUE=DATE:20300513
+SUMMARY:صيام تاسوعاء (9 المحرم) (تقريبي)
+DESCRIPTION:عن ابن عباس رضي الله عنهما قال: قال 
+ رسول الله ﷺ: «لئن بقيت إلى قابل لأصومن ال
+ تاسع». [رواه مسلم 1134]\n\n⚠ تاريخ تقريبي: رؤ
+ ية هلال هذا الشهر حدّية فلكيًا، وقد يتأخ
+ ر يومًا بحسب إعلان دار الإفتاء المصرية. س
+ يُحدَّث التقويم تلقائيًا بعد الإعلان.\n\n
+ تقويم صيام التطوع — مصر · المصدر والتفاص
+ يل: https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ashura-1452-01@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20300513
+DTEND;VALUE=DATE:20300514
+SUMMARY:صيام يوم عاشوراء (10 المحرم) (تقريبي)
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «وصيام يوم عاشوراء أحتسب على الله 
+ أن يكفّر السنة التي قبله». [رواه مسلم 1162]\n
+ \n⚠ تاريخ تقريبي: رؤية هلال هذا الشهر حدّ
+ ية فلكيًا، وقد يتأخر يومًا بحسب إعلان دا
+ ر الإفتاء المصرية. سيُحدَّث التقويم تلقا
+ ئيًا بعد الإعلان.\n\nتقويم صيام التطوع — م
+ صر · المصدر والتفاصيل: https://iamthebasel.github.io/sun
+ nah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shaban-1452-08@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20301126
+DTEND;VALUE=DATE:20301226
+SUMMARY:شهر شعبان: كان ﷺ يكثر الصيام فيه (تقر
+ يبي)
+DESCRIPTION:عن عائشة رضي الله عنها قالت: «… وما
+  رأيته أكثر صيامًا منه في شعبان». [رواه ال
+ بخاري 1969، ومسلم 1156]\n\nتنبيه: قال ﷺ: «لا يت
+ قدمن أحدكم رمضان بصوم يوم أو يومين، إلا أ
+ ن يكون رجل كان يصوم صومه فليصم ذلك اليوم»
+ . [رواه البخاري 1914، ومسلم 1082]\n\n⚠ تاريخ تق
+ ريبي: رؤية هلال هذا الشهر حدّية فلكيًا، و
+ قد يتأخر يومًا بحسب إعلان دار الإفتاء ال
+ مصرية. سيُحدَّث التقويم تلقائيًا بعد الإ
+ علان.\n\nتقويم صيام التطوع — مصر · المصدر 
+ والتفاصيل: https://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shawwal6-1452-10@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20310125
+DTEND;VALUE=DATE:20310223
+SUMMARY:موسم صيام الست من شوال
+DESCRIPTION:عن أبي أيوب الأنصاري رضي الله عنه أ
+ ن رسول الله ﷺ قال: «من صام رمضان ثم أتبعه 
+ ستًا من شوال كان كصيام الدهر». [رواه مسلم 
+ 1164]\n\nتبدأ من 2 شوال؛ يوم العيد لا يُصام.\n\n
+ التاريخ محسوب فلكيًا لمصر، والشهر واضح ا
+ لرؤية؛ يُراجَع مع الإعلان الرسمي.\n\nتقوي
+ م صيام التطوع — مصر · المصدر والتفاصيل: ht
+ tps://iamthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dhulhijja10-1452-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20310324
+DTEND;VALUE=DATE:20310402
+SUMMARY:العشر الأوائل من ذي الحجة: فضل العمل 
+ الصالح
+DESCRIPTION:عن ابن عباس رضي الله عنهما أن النبي
+  ﷺ قال: «ما العمل في أيام أفضل منها في هذه
+ »، قالوا: ولا الجهاد؟ قال: «ولا الجهاد، إ
+ لا رجل خرج يخاطر بنفسه وماله فلم يرجع بشي
+ ء». [رواه البخاري 969]\n\nالصيام من العمل الص
+ الح الداخل في عموم هذا الفضل. أما حديث صي
+ امه ﷺ تسع ذي الحجة فمختلَف في صحته.\n\nالت
+ اريخ محسوب فلكيًا لمصر، والشهر واضح الرؤ
+ ية؛ يُراجَع مع الإعلان الرسمي.\n\nتقويم صي
+ ام التطوع — مصر · المصدر والتفاصيل: https://i
+ amthebasel.github.io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arafah-1452-12@sunnah-fasting-calendar.iamthebasel.github.io
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20310401
+DTEND;VALUE=DATE:20310402
+SUMMARY:صيام يوم عرفة
+DESCRIPTION:عن أبي قتادة رضي الله عنه أن النبي 
+ ﷺ قال: «صيام يوم عرفة أحتسب على الله أن ي
+ كفّر السنة التي قبله والسنة التي بعده». [
+ رواه مسلم 1162]\n\nلغير الحاج.\n\nالتاريخ محسو
+ ب فلكيًا لمصر، والشهر واضح الرؤية؛ يُراج
+ َع مع الإعلان الرسمي.\n\nتقويم صيام التطوع
+  — مصر · المصدر والتفاصيل: https://iamthebasel.github
+ .io/sunnah-fasting-calendar/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

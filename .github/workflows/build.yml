@@ -1,0 +1,39 @@
+name: Build calendars
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "src/**", "scripts/backtest.py", "requirements.txt"]
+  schedule:
+    - cron: "23 3 1 * *"     # monthly rebuild; its commit keeps scheduled workflows alive
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Regression test against past announcements
+        run: python scripts/backtest.py
+      - name: Build calendars
+        run: python -m src.build
+      - name: Heartbeat (monthly run only)
+        if: github.event_name == 'schedule'
+        run: date -u +%Y-%m-%dT%H:%MZ > docs/last-check.txt
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || (git commit -m "Rebuild calendars" && git push)
