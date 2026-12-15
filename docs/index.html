@@ -6,9 +6,13 @@
 <title>تقويم صيام التطوع — مصر</title>
 <meta name="description" content="تقويم قابل للاشتراك في Google Calendar وApple وOutlook لأيام صيام التطوع، محسوب لمصر ومُصحَّح بإعلانات دار الإفتاء.">
 <style>
+  @font-face{font-family:"Plex Arabic";src:url(fonts/plex-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+  @font-face{font-family:"Plex Arabic";src:url(fonts/plex-600.woff2) format("woff2");font-weight:600 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+  @font-face{font-family:"Plex Arabic";src:url(fonts/plex-latin-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-024F,U+2000-206F}
+  @font-face{font-family:"Plex Arabic";src:url(fonts/plex-latin-600.woff2) format("woff2");font-weight:600 700;font-display:swap;unicode-range:U+0000-024F,U+2000-206F}
   :root{--ink:#1d2a22;--muted:#5d6b62;--line:#e3e8e4;--bg:#fbfcfa;--card:#fff;--accent:#2e7d32}
   *{box-sizing:border-box}
-  body{margin:0;font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+  body{margin:0;font-family:"Plex Arabic","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
   main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
   h1{font-size:2rem;margin:0 0 4px}
   .lead{color:var(--muted);margin:0 0 32px}
@@ -22,7 +26,7 @@
   ul.next{list-style:none;padding:0;margin:0}
   ul.next li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
   .when{color:var(--muted);white-space:nowrap}
-  .approx{font-size:.8rem;background:#fff4d6;border-radius:6px;padding:0 6px;margin-inline-start:6px}
+  .approx{font-size:.8rem;background:#fff4d6;border-radius:6px;padding:0 6px;margin-inline-start:10px;display:inline-block}
   .note{font-size:.92rem;color:var(--muted)}
   code{background:#eef2ee;padding:1px 6px;border-radius:4px;direction:ltr;display:inline-block}
 </style>
